@@ -3,8 +3,6 @@ HARDCORE HUD - END USER LICENSE AGREEMENT (EULA)
 ================================================================================
 
 Product : Hardcore HUD (Minecraft modification for Fabric)
-Version : 3.4.1+26.3
-Target  : Minecraft 26.3, Fabric Loader 0.20.1+, Java 25+
 Copyright (c) 2026 xxxquad. All Rights Reserved.
 Effective date: 2026-11-23
 
@@ -230,8 +228,6 @@ HARDCORE HUD - ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ С КОНЕЧНЫМ
 ================================================================================
 
 Продукт  : Hardcore HUD (модификация Minecraft для Fabric)
-Версия   : 3.4.1+26.3
-Платформа: Minecraft 26.3, Fabric Loader 0.20.1+, Java 25+
 Copyright (c) 2026 xxxquad. Все права защищены.
 Дата вступления в силу: 2026-11-23
 
