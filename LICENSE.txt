@@ -1,0 +1,468 @@
+================================================================================
+HARDCORE HUD - END USER LICENSE AGREEMENT (EULA)
+================================================================================
+
+Product : Hardcore HUD (Minecraft modification for Fabric)
+Version : 3.4.1+26.3
+Target  : Minecraft 26.3, Fabric Loader 0.20.1+, Java 25+
+Copyright (c) 2026 xxxquad. All Rights Reserved.
+Effective date: 2026-11-23
+
+
+--------------------------------------------------------------------------------
+1. COPYRIGHT
+--------------------------------------------------------------------------------
+
+Hardcore HUD, including but not limited to its source code, compiled bytecode,
+class files, resources, assets, textures, icons, language files, configuration
+schemas, license system, activation system, HWID derivation algorithm, data
+formats, documentation and this license text, is the exclusive property of
+xxxquad ("the Author").
+
+This software is protected by copyright law and international copyright
+treaties. All rights not expressly granted to you in this Agreement are
+reserved by the Author. No title or ownership is transferred to you.
+
+
+--------------------------------------------------------------------------------
+2. PROPRIETARY SOFTWARE - ALL RIGHTS RESERVED
+--------------------------------------------------------------------------------
+
+This is proprietary, closed-source software distributed under an
+"All Rights Reserved" regime. It is NOT free software, NOT open-source
+software, and is NOT licensed under any public license (including but not
+limited to GPL, LGPL, MIT, Apache, BSD or MPL).
+
+
+--------------------------------------------------------------------------------
+3. GRANT OF LICENSE (HWID-BOUND, NON-TRANSFERABLE)
+--------------------------------------------------------------------------------
+
+Subject to your full compliance with this Agreement and to holding a valid,
+activated license, the Author grants you a personal, limited, non-exclusive,
+non-transferable, non-sublicensable and revocable right to install and use ONE
+(1) copy of the compiled build of Hardcore HUD for your own private,
+non-commercial use.
+
+Streaming, recording and publishing video content about Hardcore HUD (for
+example on Twitch, YouTube or similar platforms), including monetized content,
+is permitted and requires no separate commercial license, provided that the
+software itself is not redistributed and this Agreement is respected.
+
+THE LICENSE IS BOUND TO A SINGLE MACHINE VIA A HARDWARE IDENTIFIER (HWID):
+
+  a) A unique 16-character HWID is calculated locally on your machine from
+     stable hardware and system identifiers (on Windows: MachineGuid, the
+     serial number of the system volume and the CPU model; on Linux:
+     /etc/machine-id, the DMI product UUID and the CPU model string).
+  b) Your license key (license.key) is cryptographically bound to that HWID
+     and is verified on every launch.
+  c) One license key is valid on exactly one machine. Using the same key on
+     another machine, or sharing, publishing, selling or otherwise
+     distributing the key or the activated build, is a material breach of
+     this Agreement.
+  d) Replacing or substantially changing your hardware (motherboard,
+     system disk, CPU, or a clean OS reinstall with a new machine identity)
+     may change the HWID and therefore invalidate the key. A reissue may be
+     requested from the Author. Where the mandatory law applicable to you
+     (for example consumer protection law) grants you a remedy in such a
+     case, the Author will provide that remedy; otherwise a reissue is
+     granted at the Author's discretion and may be refused.
+  e) The Author may revoke, block or blacklist any license key that is
+     leaked, shared, resold, tampered with or otherwise used in violation
+     of this Agreement, and may stop issuing new keys for any HWID.
+
+No license is granted to any machine on which the software has not been
+activated. Any build obtained without a valid license, or used after
+revocation, is used without permission.
+
+
+--------------------------------------------------------------------------------
+4. PROHIBITED ACTIONS
+--------------------------------------------------------------------------------
+
+You may NOT, in whole or in part:
+
+  a) copy, duplicate, mirror, archive or back up the software for any purpose
+     other than a single personal backup of your own activated installation;
+  b) decompile, disassemble, decrypt or otherwise reverse engineer the
+     software, its bytecode, its resources or its license and activation
+     mechanisms;
+  c) modify, patch, adapt, translate, alter or create derivative works of the
+     software, or remove, hide, bypass or alter any copyright notice, license
+     check, HWID check, signature check, watermark or attribution;
+  d) bypass, crack, keygen, emulate, spoof or otherwise circumvent the
+     licensing, activation, HWID binding, integrity verification or anti-tamper
+     systems, including spoofing hardware identifiers;
+  e) distribute, publish, upload, share, rent, lease, lend, sell, resell,
+     sublicense or otherwise make the software or any part of it available to
+     any third party, whether for free or for payment, including via file
+     hostings, mod portals, launchers, Discord, Telegram, private packs,
+     "builds" or bundled modpacks;
+  f) include the software in any modpack, server pack, paid or free product,
+     or any commercial offering without a separate written permission from the
+     Author;
+  g) use the software for any unlawful purpose, or in a way that infringes the
+     rights of the Author or any third party;
+  h) claim authorship of the software or of any part of it;
+  i) extract, reuse or redistribute the license/activation system, the HWID
+     algorithm or the data formats for use in other projects.
+
+Any attempt to do any of the above immediately and automatically terminates
+your license, and may lead to civil and/or criminal liability. This does not
+limit any mandatory right you have under the law applicable to you.
+
+
+--------------------------------------------------------------------------------
+5. NO TRANSFER, NO SUBLICENSE
+--------------------------------------------------------------------------------
+
+You may not transfer, assign, sell, gift or otherwise convey this license or
+your activated installation to anyone. The license is personal and tied to
+your HWID.
+
+
+--------------------------------------------------------------------------------
+6. THIRD-PARTY COMPONENTS
+--------------------------------------------------------------------------------
+
+Hardcore HUD is a modification for Minecraft and depends on Minecraft
+(Mojang Studios / Microsoft), Fabric Loader and the Fabric API, which are
+distributed under their own respective licenses and terms. This Agreement does
+not grant you any rights to those components and does not alter their terms.
+Hardcore HUD is not an official Minecraft product and is not approved by or
+associated with Mojang Studios or Microsoft.
+
+
+--------------------------------------------------------------------------------
+7. UPDATES AND SUPPORT
+--------------------------------------------------------------------------------
+
+The Author is not obliged to provide updates, fixes, new features or support.
+Any update provided is covered by this Agreement unless a separate license
+accompanies it. The Author may change, suspend or discontinue the software, or
+stop issuing new license keys, at any time without notice.
+
+
+--------------------------------------------------------------------------------
+8. TERMINATION
+--------------------------------------------------------------------------------
+
+This license is effective until terminated. It terminates automatically,
+without notice, if you breach any term of this Agreement, or if your license
+key is revoked. On termination you must stop using the software and delete all
+copies in your possession. Sections 1, 4, 9, 10, 11 and 12 survive termination.
+
+
+--------------------------------------------------------------------------------
+9. NO WARRANTY
+--------------------------------------------------------------------------------
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE AUTHOR DOES
+NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE, UNINTERRUPTED, COMPATIBLE
+WITH ANY PARTICULAR MODPACK, SERVER OR VERSION, OR THAT DEFECTS WILL BE
+CORRECTED. YOU USE THE SOFTWARE ENTIRELY AT YOUR OWN RISK.
+
+
+--------------------------------------------------------------------------------
+10. LIMITATION OF LIABILITY
+--------------------------------------------------------------------------------
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHOR SHALL NOT BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR
+PUNITIVE DAMAGES WHATSOEVER, INCLUDING BUT NOT LIMITED TO LOSS OF DATA, LOSS
+OF GAME PROGRESS, LOSS OF PROFITS, CORRUPTED WORLDS, BANS, SERVER ISSUES OR
+HARDWARE FAILURE, ARISING OUT OF OR IN ANY WAY RELATED TO THE USE OF OR
+INABILITY TO USE THE SOFTWARE, EVEN IF THE AUTHOR HAS BEEN ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES. IN NO EVENT SHALL THE AUTHOR'S TOTAL LIABILITY
+EXCEED THE AMOUNT YOU ACTUALLY PAID FOR THE LICENSE. Nothing in this section
+excludes or limits liability that cannot be excluded or limited by law.
+
+
+--------------------------------------------------------------------------------
+11. HARDWARE CHANGES
+--------------------------------------------------------------------------------
+
+Because the license is HWID-bound, a change of hardware, a new machine or a
+system reinstall that alters the HWID is not by itself a defect of the
+software. Except where the mandatory law applicable to you (for example
+consumer protection law) provides otherwise, no refund, replacement or free
+reissue is guaranteed in such cases; any reissue is granted at the Author's
+discretion. Where such mandatory law grants you a remedy, the Author will
+honour it.
+
+
+--------------------------------------------------------------------------------
+12. GENERAL
+--------------------------------------------------------------------------------
+
+  a) This Agreement is the entire agreement between you and the Author
+     regarding the software and supersedes any prior statements.
+  b) If any provision is held unenforceable, the remaining provisions remain
+     in full force.
+  c) Failure by the Author to enforce any provision is not a waiver of it.
+  d) You are responsible for complying with the laws of your jurisdiction.
+  e) By installing, activating or using Hardcore HUD you confirm that you have
+     read, understood and accepted this Agreement. If the software is obtained
+     through a purchase, completing the purchase after this Agreement has been
+     made available to you (for example via a link on the product page before
+     payment) also constitutes acceptance. If you do not agree, do not
+     install, activate or use the software and delete all copies.
+  f) Nothing in this Agreement excludes or limits any right you have as a
+     consumer under mandatory provisions of the law of your country of
+     residence. If any provision of this Agreement conflicts with such
+     mandatory provisions, those provisions prevail to the extent of the
+     conflict, and the remaining terms stay in force.
+
+
+Contact / license requests:
+  Email    : hardcorehudmod@gmail.com
+  Telegram : @xxxquad
+  Or the same place where you purchased the license.
+
+Copyright (c) 2026 xxxquad. All Rights Reserved.
+
+
+================================================================================
+HARDCORE HUD - ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ С КОНЕЧНЫМ ПОЛЬЗОВАТЕЛЕМ (EULA)
+================================================================================
+
+Продукт  : Hardcore HUD (модификация Minecraft для Fabric)
+Версия   : 3.4.1+26.3
+Платформа: Minecraft 26.3, Fabric Loader 0.20.1+, Java 25+
+Copyright (c) 2026 xxxquad. Все права защищены.
+Дата вступления в силу: 2026-11-23
+
+
+--------------------------------------------------------------------------------
+1. АВТОРСКОЕ ПРАВО
+--------------------------------------------------------------------------------
+
+Hardcore HUD, включая исходный код, скомпилированный байткод, class-файлы,
+ресурсы, ассеты, текстуры, иконки, языковые файлы, схемы конфигурации,
+систему лицензирования, систему активации, алгоритм вычисления HWID, форматы
+данных, документацию и настоящий текст лицензии, является исключительной
+собственностью xxxquad («Автор»).
+
+Программное обеспечение охраняется законодательством об авторском праве и
+международными договорами. Все права, прямо не предоставленные вам настоящим
+Соглашением, сохраняются за Автором. Никакие права собственности вам не
+передаются.
+
+
+--------------------------------------------------------------------------------
+2. ПРОПРИЕТАРНОЕ ПО - ВСЕ ПРАВА ЗАЩИЩЕНЫ
+--------------------------------------------------------------------------------
+
+Это проприетарное программное обеспечение с закрытым исходным кодом,
+распространяемое на условиях «All Rights Reserved» (все права защищены).
+Оно НЕ является свободным ПО, НЕ является open-source и НЕ распространяется
+ни под какой публичной лицензией (включая, но не ограничиваясь, GPL, LGPL,
+MIT, Apache, BSD, MPL).
+
+
+--------------------------------------------------------------------------------
+3. ПРЕДОСТАВЛЕНИЕ ЛИЦЕНЗИИ (ПРИВЯЗКА К HWID, БЕЗ ПЕРЕДАЧИ)
+--------------------------------------------------------------------------------
+
+При полном соблюдении вами настоящего Соглашения и наличии действующей
+активированной лицензии Автор предоставляет вам персональное, ограниченное,
+неисключительное, непередаваемое, не подлежащее сублицензированию и
+отзываемое право установить и использовать ОДНУ (1) копию скомпилированной
+сборки Hardcore HUD для собственного личного некоммерческого использования.
+
+Стримы, запись и публикация видеоконтента о Hardcore HUD (например, на Twitch,
+YouTube или аналогичных платформах), в том числе монетизируемого, разрешены и
+не требуют отдельной коммерческой лицензии при условии, что само ПО не
+распространяется и настоящее Соглашение соблюдается.
+
+ЛИЦЕНЗИЯ ПРИВЯЗАНА К ОДНОМУ КОМПЬЮТЕРУ ЧЕРЕЗ ИДЕНТИФИКАТОР ОБОРУДОВАНИЯ
+(HWID):
+
+  а) Уникальный 16-символьный HWID вычисляется локально на вашей машине из
+     стабильных идентификаторов оборудования и системы (в Windows:
+     MachineGuid, серийный номер системного тома и модель процессора;
+     в Linux: /etc/machine-id, DMI product UUID и строка модели CPU).
+  б) Ваш лицензионный ключ (license.key) криптографически привязан к этому
+     HWID и проверяется при каждом запуске.
+  в) Один лицензионный ключ действителен ровно на одном компьютере.
+     Использование того же ключа на другой машине, а также передача,
+     публикация, продажа или иное распространение ключа или
+     активированной сборки является существенным нарушением Соглашения.
+  г) Замена или существенное изменение оборудования (материнская плата,
+     системный диск, процессор, либо чистая переустановка ОС с новой
+     идентичностью машины) может изменить HWID и тем самым сделать ключ
+     недействительным. Перевыпуск ключа может быть запрошен у Автора. Если
+     применимое к вам императивное законодательство (например, закон о
+     защите прав потребителей) предоставляет вам в таком случае средство
+     правовой защиты, Автор предоставит его; в остальных случаях перевыпуск
+     осуществляется по усмотрению Автора и может быть отклонён.
+  д) Автор вправе отозвать, заблокировать или внести в чёрный список любой
+     ключ, который был слит, передан третьим лицам, перепродан,
+     модифицирован или иным образом использован в нарушение Соглашения, а
+     также прекратить выдачу новых ключей для любого HWID.
+
+Лицензия не предоставляется ни на одну машину, на которой ПО не было
+активировано. Любая сборка, полученная без действующей лицензии либо
+используемая после отзыва, используется без разрешения.
+
+
+--------------------------------------------------------------------------------
+4. ЗАПРЕЩЁННЫЕ ДЕЙСТВИЯ
+--------------------------------------------------------------------------------
+
+Вам запрещается полностью или частично:
+
+  а) копировать, дублировать, зеркалировать, архивировать ПО или делать его
+     резервные копии для любых целей, кроме одной личной резервной копии
+     вашей собственной активированной установки;
+  б) декомпилировать, дизассемблировать, расшифровывать или иным образом
+     проводить обратную разработку ПО, его байткода, ресурсов, а также
+     механизмов лицензирования и активации;
+  в) изменять, патчить, адаптировать, переводить, модифицировать ПО или
+     создавать производные произведения, а также удалять, скрывать,
+     обходить или изменять любые уведомления об авторских правах, проверки
+     лицензии, проверки HWID, проверки подписи, водяные знаки и указания
+     авторства;
+  г) обходить, взламывать, генерировать ключи, эмулировать, подменять или
+     иным образом преодолевать системы лицензирования, активации, привязки
+     к HWID, проверки целостности и защиты от вмешательства, в том числе
+     подменять идентификаторы оборудования;
+  д) распространять, публиковать, загружать, передавать, сдавать в аренду,
+     давать взаймы, продавать, перепродавать, сублицензировать или иным
+     образом предоставлять ПО или любую его часть третьим лицам — бесплатно
+     или за плату, в том числе через файлообменники, мод-порталы, лаунчеры,
+     Discord, Telegram, приватные сборки, «сборки» и модпаки;
+  е) включать ПО в любой модпак, серверный пак, платный или бесплатный
+     продукт либо коммерческое предложение без отдельного письменного
+     разрешения Автора;
+  ж) использовать ПО в незаконных целях или способом, нарушающим права
+     Автора либо третьих лиц;
+  з) присваивать себе авторство ПО или любой его части;
+  и) извлекать, повторно использовать или распространять систему
+     лицензирования/активации, алгоритм HWID или форматы данных в других
+     проектах.
+
+Любая попытка совершить указанное немедленно и автоматически прекращает
+действие вашей лицензии и может повлечь гражданскую и (или) уголовную
+ответственность. Это не ограничивает императивные права, предоставленные
+вам применимым законодательством.
+
+
+--------------------------------------------------------------------------------
+5. БЕЗ ПЕРЕДАЧИ И СУБЛИЦЕНЗИРОВАНИЯ
+--------------------------------------------------------------------------------
+
+Вы не вправе передавать, уступать, продавать, дарить или иным образом
+отчуждать данную лицензию или вашу активированную установку кому-либо.
+Лицензия является персональной и привязана к вашему HWID.
+
+
+--------------------------------------------------------------------------------
+6. КОМПОНЕНТЫ ТРЕТЬИХ ЛИЦ
+--------------------------------------------------------------------------------
+
+Hardcore HUD является модификацией Minecraft и зависит от Minecraft
+(Mojang Studios / Microsoft), Fabric Loader и Fabric API, которые
+распространяются на условиях собственных лицензий и соглашений. Настоящее
+Соглашение не предоставляет вам никаких прав на эти компоненты и не изменяет
+их условия. Hardcore HUD не является официальным продуктом Minecraft и не
+одобрен Mojang Studios или Microsoft и не связан с ними.
+
+
+--------------------------------------------------------------------------------
+7. ОБНОВЛЕНИЯ И ПОДДЕРЖКА
+--------------------------------------------------------------------------------
+
+Автор не обязан предоставлять обновления, исправления, новые функции или
+поддержку. Любое предоставленное обновление регулируется настоящим
+Соглашением, если к нему не прилагается отдельная лицензия. Автор вправе в
+любое время без уведомления изменять, приостанавливать или прекращать выпуск
+ПО, а также прекратить выдачу новых лицензионных ключей.
+
+
+--------------------------------------------------------------------------------
+8. ПРЕКРАЩЕНИЕ ДЕЙСТВИЯ
+--------------------------------------------------------------------------------
+
+Лицензия действует до момента прекращения. Она прекращается автоматически,
+без уведомления, при нарушении вами любого условия настоящего Соглашения
+либо при отзыве вашего лицензионного ключа. При прекращении вы обязаны
+прекратить использование ПО и удалить все его копии. Разделы 1, 4, 9, 10,
+11 и 12 сохраняют силу после прекращения.
+
+
+--------------------------------------------------------------------------------
+9. ОТСУТСТВИЕ ГАРАНТИЙ
+--------------------------------------------------------------------------------
+
+ПО ПРЕДОСТАВЛЯЕТСЯ «КАК ЕСТЬ» (AS IS), БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ, ЯВНЫХ ИЛИ
+ПОДРАЗУМЕВАЕМЫХ, ВКЛЮЧАЯ, НО НЕ ОГРАНИЧИВАЯСЬ, ГАРАНТИИ ТОВАРНОЙ
+ПРИГОДНОСТИ, ПРИГОДНОСТИ ДЛЯ КОНКРЕТНОЙ ЦЕЛИ, ПРАВА СОБСТВЕННОСТИ И
+НЕНАРУШЕНИЯ ПРАВ. АВТОР НЕ ГАРАНТИРУЕТ, ЧТО ПО БУДЕТ РАБОТАТЬ БЕЗ ОШИБОК И
+ПЕРЕБОЕВ, БУДЕТ СОВМЕСТИМО С КОНКРЕТНЫМ МОДПАКОМ, СЕРВЕРОМ ИЛИ ВЕРСИЕЙ,
+ИЛИ ЧТО ДЕФЕКТЫ БУДУТ ИСПРАВЛЕНЫ. ВЫ ИСПОЛЬЗУЕТЕ ПО ПОЛНОСТЬЮ НА СВОЙ РИСК.
+
+
+--------------------------------------------------------------------------------
+10. ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ
+--------------------------------------------------------------------------------
+
+В МАКСИМАЛЬНО ДОПУСТИМОЙ ПРИМЕНИМЫМ ПРАВОМ СТЕПЕНИ АВТОР НЕ НЕСЁТ
+ОТВЕТСТВЕННОСТИ ЗА ЛЮБЫЕ ПРЯМЫЕ, КОСВЕННЫЕ, СЛУЧАЙНЫЕ, ОСОБЫЕ,
+ПОСЛЕДУЮЩИЕ ИЛИ ШТРАФНЫЕ УБЫТКИ, ВКЛЮЧАЯ, НО НЕ ОГРАНИЧИВАЯСЬ, ПОТЕРЮ
+ДАННЫХ, ПОТЕРЮ ИГРОВОГО ПРОГРЕССА, УПУЩЕННУЮ ВЫГОДУ, ПОВРЕЖДЁННЫЕ МИРЫ,
+БАНЫ, ПРОБЛЕМЫ НА СЕРВЕРАХ ИЛИ ОТКАЗ ОБОРУДОВАНИЯ, ВОЗНИКШИЕ ИЗ-ЗА
+ИСПОЛЬЗОВАНИЯ ИЛИ НЕВОЗМОЖНОСТИ ИСПОЛЬЗОВАНИЯ ПО, ДАЖЕ ЕСЛИ АВТОР БЫЛ
+УВЕДОМЛЁН О ВОЗМОЖНОСТИ ТАКИХ УБЫТКОВ. СОВОКУПНАЯ ОТВЕТСТВЕННОСТЬ АВТОРА
+НИ ПРИ КАКИХ ОБСТОЯТЕЛЬСТВАХ НЕ ПРЕВЫШАЕТ СУММУ, ФАКТИЧЕСКИ УПЛАЧЕННУЮ ВАМИ
+ЗА ЛИЦЕНЗИЮ. Ничто в настоящем разделе не исключает и не ограничивает
+ответственность, которую нельзя исключить или ограничить по закону.
+
+
+--------------------------------------------------------------------------------
+11. СМЕНА ОБОРУДОВАНИЯ
+--------------------------------------------------------------------------------
+
+Поскольку лицензия привязана к HWID, смена оборудования, новый компьютер или
+переустановка системы, изменяющая HWID, сама по себе не является дефектом ПО.
+Если применимое к вам императивное законодательство (например, закон о защите
+прав потребителей) не предусматривает иного, возврат средств, замена или
+бесплатный перевыпуск в таких случаях не гарантируются; перевыпуск
+осуществляется по усмотрению Автора. Если такое императивное законодательство
+предоставляет вам средство правовой защиты, Автор его предоставит.
+
+
+--------------------------------------------------------------------------------
+12. ОБЩИЕ ПОЛОЖЕНИЯ
+--------------------------------------------------------------------------------
+
+  а) Настоящее Соглашение является полным соглашением между вами и Автором в
+     отношении ПО и заменяет все предшествующие заявления.
+  б) Если какое-либо положение признано неисполнимым, остальные положения
+     сохраняют полную силу.
+  в) Неисполнение Автором какого-либо положения не является отказом от него.
+  г) Вы несёте ответственность за соблюдение законодательства вашей
+     юрисдикции.
+  д) Устанавливая, активируя или используя Hardcore HUD, вы подтверждаете,
+     что прочитали, поняли и приняли настоящее Соглашение. Если ПО
+     приобретается за плату, согласием также считается завершение покупки
+     после того, как настоящее Соглашение было предоставлено вам (например,
+     по ссылке на странице товара до оплаты). Если вы не согласны — не
+     устанавливайте, не активируйте и не используйте ПО и удалите все его
+     копии.
+  е) Ничто в настоящем Соглашении не исключает и не ограничивает права,
+     которые вы имеете как потребитель в силу императивных норм
+     законодательства страны вашего проживания. Если какое-либо положение
+     настоящего Соглашения противоречит таким императивным нормам, эти нормы
+     применяются в части противоречия, а остальные условия сохраняют силу.
+
+
+Связь / запросы лицензии:
+  Почта    : hardcorehudmod@gmail.com
+  Telegram : @xxxquad
+  Либо там же, где вы приобретали лицензию.
+
+Copyright (c) 2026 xxxquad. Все права защищены.
