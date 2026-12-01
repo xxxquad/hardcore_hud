@@ -1,20 +1,26 @@
-<div align="center">
+﻿<div align="center">
 
 # Hardcore HUD
 
-Stats, goals, and progress, right inside Minecraft.
+**Stats, goals, and progress, right inside Minecraft.**
 No spreadsheets to check, no numbers to memorize. One clean panel.
 
-[![Minecraft](https://img.shields.io/badge/Minecraft-26.3-30363d?style=flat-square&labelColor=161b22)](#requirements)
-[![Fabric](https://img.shields.io/badge/Fabric-0.20.1%2B-30363d?style=flat-square&labelColor=161b22)](#requirements)
-[![Java](https://img.shields.io/badge/Java-25%2B-30363d?style=flat-square&labelColor=161b22)](#requirements)
-[![Price](https://img.shields.io/badge/Price-699%20RUB-bf8700?style=flat-square&labelColor=161b22)](#buying)
+[![Version](https://img.shields.io/badge/version-3.0-8957e5?style=flat-square&labelColor=0d1117)](#whats-new-in-version-3)
+[![Minecraft](https://img.shields.io/badge/Minecraft-26.3-3fb950?style=flat-square&labelColor=0d1117)](https://minecraft.net)
+[![Fabric](https://img.shields.io/badge/Fabric-0.20.1%2B-d2a86b?style=flat-square&labelColor=0d1117)](#requirements)
+[![Java](https://img.shields.io/badge/Java-25%2B-e76f00?style=flat-square&labelColor=0d1117)](#requirements)
+[![Price](https://img.shields.io/badge/price-699%20RUB-58a6ff?style=flat-square&labelColor=0d1117)](#buying)
+[![Language](https://img.shields.io/badge/lang-RU%20%7C%20EN-a371f7?style=flat-square&labelColor=0d1117)](#русская-версия)
 
-[Buy on Boosty](https://boosty.to/xxxquad) &nbsp;·&nbsp; [Telegram](https://t.me/xxxquad) &nbsp;·&nbsp; [Email](mailto:hardcorehudmod@gmail.com)
+[![Buy on Boosty](https://img.shields.io/badge/Buy%20on-Boosty-f15a24?style=for-the-badge)](https://boosty.to/xxxquad)
+[![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xxxquad)
+[![Email](https://img.shields.io/badge/Email-write%20me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hardcorehudmod@gmail.com)
 
 **English** &nbsp;·&nbsp; [Русский](#русская-версия)
 
 </div>
+
+---
 
 ## Overview
 
@@ -22,7 +28,10 @@ Hardcore HUD is a Fabric mod that collects player stats and shows them right in 
 
 It works in singleplayer, over LAN, and on dedicated servers. It supports Russian and English and automatically picks up blocks, items, and mobs from other mods. It fits normal playthroughs, hardcore worlds, and servers.
 
+> [!IMPORTANT]
 > **Price: 699 RUB.** Everything is delivered through Boosty DMs, see [Buying](#buying).
+
+---
 
 ## What the HUD shows
 
@@ -34,6 +43,8 @@ It works in singleplayer, over LAN, and on dedicated servers. It supports Russia
 | **Stats section** | Selected lines with item icons, one to eight lines per page, and automatic page switching. |
 | **Goals section** | Tracks items and mobs in pieces or stacks and plays a completion animation. |
 | **Layout** | Long names are trimmed neatly so the panel does not jump around. Values are shown in meters or kilometers, hearts, time, and days. |
+
+---
 
 ## What you can track
 
@@ -99,15 +110,20 @@ It works in singleplayer, over LAN, and on dedicated servers. It supports Russia
 
 </details>
 
+---
+
 ## How stats are counted
 
+> [!NOTE]
 > Stats are based on items actually received, not on every block broken.
 
 - Blocks you placed yourself do not count
 - Creative mode does not count
 - Moving items around your inventory or containers does not create double counts
 - Counters are stored per player and survive death
-- Vanilla stats cover the whole world history; mining counters start when the mod is installed
+- Vanilla stats cover the whole world history, while mining counters start when the mod is installed
+
+---
 
 ## Goals
 
@@ -116,6 +132,8 @@ It works in singleplayer, over LAN, and on dedicated servers. It supports Russia
 - Progress starts when the goal is created, not at world start
 - When completed, the goal flashes, flies away, and disappears while the rest move up
 - Goals support search, drag-and-drop ordering, separate pages, and display time
+
+---
 
 ## Settings
 
@@ -130,30 +148,39 @@ Press <kbd>F6</kbd> to open the menu. There are six tabs:
 - Switch Russian and English on the fly
 - Keep a separate config for every world and server, settings save automatically
 
+---
+
 ## Multiplayer
 
-> For multiplayer, the mod must be installed on **both the client and the server**. Client and server versions must match.
+> [!WARNING]
+> The mod must be installed on **both the client and the server**, and client and server versions must match.
 
 - The server calculates stats and the client displays them
 - A server needs a separate key, message me in advance, because server keys are not always possible
 
+---
+
 ## What's new in version 3
 
-- [x] The stat catalog was rewritten with more entries and automatic mod support
-- [x] Mining tracking is more accurate and ignores self-placed blocks and creative mode
-- [x] Goals were added
-- [x] Per-world and per-server configs were added
-- [x] Multiplayer, real-time updates, and version checks were added
-- [x] A new interface with search, drag-and-drop, and color pickers was added
+| | Change |
+|:--|:--|
+| **1** | The stat catalog was rewritten with more entries and automatic mod support |
+| **2** | Mining tracking is more accurate and ignores self-placed blocks and creative mode |
+| **3** | Goals were added |
+| **4** | Per-world and per-server configs were added |
+| **5** | Multiplayer, real-time updates, and version checks were added |
+| **6** | A new interface with search, drag-and-drop, and color pickers was added |
+
+---
 
 ## Buying
 
 1. Message me in Boosty DMs or use the contacts below
 2. After purchase, I send you the mod
 3. You open the activation window in the game by pressing <kbd>F6</kbd>, copy your HWID, and send it to me
-4. I issue your license key; you need to move it to the mods folder. After restarting, everything works
+4. I issue your license key, move it to the mods folder, and after restarting everything works
 
-After that, install the mod, press <kbd>F6</kbd>, and activate the key.
+---
 
 ## License and HWID
 
@@ -161,11 +188,19 @@ By purchasing, you agree to the [mod license](LICENSE.txt).
 
 The key is tied to your PC's HWID. You can copy the HWID in the activation window. If your HWID changes, message me and I will reissue the key.
 
+> [!CAUTION]
 > Without a valid key the HUD does not render, and the server part on a dedicated server will not start.
+
+---
 
 ## Languages and versions
 
-Need a different language or a build for another Minecraft or Fabric version? Message me and I can do it for a small extra fee. Time and price depend on the version, so ask in advance.
+> [!TIP]
+> Need a different language or a build for another Minecraft or Fabric version? Message me and I can do it for a small extra fee.
+
+Time and price depend on the version, so ask in advance.
+
+---
 
 ## Requirements
 
@@ -178,13 +213,16 @@ Need a different language or a build for another Minecraft or Fabric version? Me
 | Mod loader | **Fabric only**, not Forge or NeoForge |
 | Multiplayer | Mod needed on both client and server |
 
+> [!TIP]
 > Other compatible 26.3 Fabric API versions usually work, but ask first.
+
+---
 
 ## Contacts
 
-- Email: [hardcorehudmod@gmail.com](mailto:hardcorehudmod@gmail.com)
-- Telegram: [@xxxquad](https://t.me/xxxquad)
-- Boosty: [direct messages](https://boosty.to/xxxquad)
+[![Boosty](https://img.shields.io/badge/Buy-Boosty-f15a24?style=flat-square&labelColor=0d1117)](https://boosty.to/xxxquad)
+[![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=flat-square&labelColor=0d1117)](https://t.me/xxxquad)
+[![Email](https://img.shields.io/badge/Email-hardcorehudmod%40gmail.com-ea4335?style=flat-square&labelColor=0d1117)](mailto:hardcorehudmod@gmail.com)
 
 If you find a bug, have a suggestion, or a question, message me as well.
 
@@ -192,11 +230,13 @@ If you find a bug, have a suggestion, or a question, message me as well.
 
 <div align="center">
 
-## Русская версия
+# Русская версия
 
 [English](#overview) &nbsp;·&nbsp; **Русский**
 
 </div>
+
+---
 
 ## Обзор
 
@@ -204,7 +244,10 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 
 Мод работает в одиночной игре, по LAN и на выделенных серверах. Поддерживает русский и английский, автоматически подхватывает блоки, предметы и мобов из других модов. Подойдёт для обычных прохождений, хардкорных миров и серверов.
 
+> [!IMPORTANT]
 > **Цена: 699 рублей.** Покупка и выдача мода идут через личные сообщения Boosty, см. [Покупка](#покупка).
+
+---
 
 ## Что показывает HUD
 
@@ -216,6 +259,8 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 | **Статистика** | Выбранные строки с иконками предметов, от одной до восьми строк на страницу, с автопереключением. |
 | **Цели** | Следят за предметами и мобами в штуках или стаках и показывают анимацию выполнения. |
 | **Вёрстка** | Длинные названия аккуратно обрезаются, панель не разъезжается. Значения показываются в метрах или километрах, сердцах, времени и днях. |
+
+---
 
 ## Что можно отслеживать
 
@@ -281,8 +326,11 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 
 </details>
 
+---
+
 ## Как считается статистика
 
+> [!NOTE]
 > Статистика считается по реально полученным предметам, а не по каждому разрушенному блоку.
 
 - Блоки, которые вы поставили сами, не засчитываются
@@ -291,6 +339,8 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 - Счётчики сохраняются за игроком и переживают смерть
 - Ванильная статистика знает всю историю мира, а счётчики добычи стартуют с момента установки мода
 
+---
+
 ## Цели
 
 - Цель можно поставить на убийство моба или на добычу блока или предмета
@@ -298,6 +348,8 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 - Прогресс считается с момента создания цели, а не с начала мира
 - После выполнения цель мигает, улетает и исчезает, остальные поднимаются
 - Цели поддерживают поиск, перетаскивание для порядка, отдельные страницы и время показа
+
+---
 
 ## Настройка
 
@@ -312,21 +364,30 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 - Переключать русский и английский на лету
 - Держать отдельный конфиг для каждого мира и сервера, настройки сохраняются автоматически
 
+---
+
 ## Мультиплеер
 
-> Для игры на сервере мод нужен **и на клиенте, и на сервере**. Версии клиента и сервера должны совпадать.
+> [!WARNING]
+> Мод нужен **и на клиенте, и на сервере**, версии клиента и сервера должны совпадать.
 
 - Сервер считает статистику, клиент показывает
 - Для сервера нужен отдельный ключ, напишите заранее
 
+---
+
 ## Что нового в версии 3
 
-- [x] Каталог статистики переписан: больше показателей и автоматическая поддержка модов
-- [x] Учёт добычи стал точнее и игнорирует свои блоки и креатив
-- [x] Появились цели
-- [x] Появились отдельные конфиги для миров и серверов
-- [x] Появились мультиплеер, обновление в реальном времени и проверка версий
-- [x] Появился новый интерфейс с поиском, перетаскиванием и цветовыми пикерами
+| | Изменение |
+|:--|:--|
+| **1** | Каталог статистики переписан: больше показателей и автоматическая поддержка модов |
+| **2** | Учёт добычи стал точнее и игнорирует свои блоки и креатив |
+| **3** | Появились цели |
+| **4** | Появились отдельные конфиги для миров и серверов |
+| **5** | Появились мультиплеер, обновление в реальном времени и проверка версий |
+| **6** | Появился новый интерфейс с поиском, перетаскиванием и цветовыми пикерами |
+
+---
 
 ## Покупка
 
@@ -335,17 +396,27 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 3. Вы открываете окно активации в игре на <kbd>F6</kbd>, копируете HWID и присылаете мне
 4. Я выдаю ключ лицензии, его нужно перенести в папку с самим модом (mods). После перезапуска все работает
 
+---
+
 ## Лицензия и HWID
 
 Оформляя покупку, вы соглашаетесь с [лицензией мода](LICENSE.txt).
 
 Ключ привязан к HWID компьютера. HWID можно скопировать в окне активации. Если HWID изменился, напишите, и я перевыпущу ключ.
 
+> [!CAUTION]
 > Без действующего ключа HUD не отображается, а серверная часть на выделенном сервере не запускается.
+
+---
 
 ## Языки и версии
 
-Нужен другой язык или сборка под другую версию Minecraft или Fabric? Напишите, и я сделаю за небольшую доплату. Сроки и цена зависят от версии, поэтому лучше уточнить заранее.
+> [!TIP]
+> Нужен другой язык или сборка под другую версию Minecraft или Fabric? Напишите, и я сделаю за небольшую доплату.
+
+Сроки и цена зависят от версии, поэтому лучше уточнить заранее.
+
+---
 
 ## Требования
 
@@ -358,13 +429,16 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 | Загрузчик модов | **только Fabric**, не Forge и не NeoForge |
 | Мультиплеер | мод нужен и на клиенте, и на сервере |
 
+> [!TIP]
 > Другие совместимые версии Fabric API для 26.3 обычно подходят, но лучше уточнить.
+
+---
 
 ## Контакты
 
-- Email: [hardcorehudmod@gmail.com](mailto:hardcorehudmod@gmail.com)
-- Telegram: [@xxxquad](https://t.me/xxxquad)
-- Boosty: [личные сообщения](https://boosty.to/xxxquad)
+[![Boosty](https://img.shields.io/badge/Купить-Boosty-f15a24?style=flat-square&labelColor=0d1117)](https://boosty.to/xxxquad)
+[![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=flat-square&labelColor=0d1117)](https://t.me/xxxquad)
+[![Email](https://img.shields.io/badge/Email-hardcorehudmod%40gmail.com-ea4335?style=flat-square&labelColor=0d1117)](mailto:hardcorehudmod@gmail.com)
 
 Если нашли баг, есть совет по улучшению или вопрос - пишите.
 
