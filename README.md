@@ -1,26 +1,22 @@
 ﻿<div align="center">
 
-# Hardcore HUD
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:1f6feb&height=200&section=header&text=Hardcore%20HUD&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=Stats%2C%20goals%20and%20progress%20inside%20Minecraft&descAlignY=64&descSize=16" alt="Hardcore HUD" />
 
-**Stats, goals, and progress, right inside Minecraft.**
-No spreadsheets to check, no numbers to memorize. One clean panel.
+<!-- ВЕРСИЯ: меняй только здесь, в бейдже ниже (3.4.1) -->
+[![Version](https://img.shields.io/badge/version-3.4.1-8957e5?style=flat-square&labelColor=3d2464)](#whats-new-in-version-3)
+[![Minecraft](https://img.shields.io/badge/Minecraft-26.3-3fb950?style=flat-square&labelColor=1b4a26)](#requirements)
+[![Fabric](https://img.shields.io/badge/Fabric-0.20.1%2B-d2a86b?style=flat-square&labelColor=4d3a1e)](#requirements)
+[![Java](https://img.shields.io/badge/Java-25%2B-e76f00?style=flat-square&labelColor=5c3200)](#requirements)
+[![Price](https://img.shields.io/badge/price-699%20RUB-58a6ff?style=flat-square&labelColor=12395e)](#buying)
+[![Language](https://img.shields.io/badge/lang-RU%20%7C%20EN-a371f7?style=flat-square&labelColor=3a2a63)](#русская-версия)
 
-[![Version](https://img.shields.io/badge/version-3.0-8957e5?style=flat-square&labelColor=0d1117)](#whats-new-in-version-3)
-[![Minecraft](https://img.shields.io/badge/Minecraft-26.3-3fb950?style=flat-square&labelColor=0d1117)](https://minecraft.net)
-[![Fabric](https://img.shields.io/badge/Fabric-0.20.1%2B-d2a86b?style=flat-square&labelColor=0d1117)](#requirements)
-[![Java](https://img.shields.io/badge/Java-25%2B-e76f00?style=flat-square&labelColor=0d1117)](#requirements)
-[![Price](https://img.shields.io/badge/price-699%20RUB-58a6ff?style=flat-square&labelColor=0d1117)](#buying)
-[![Language](https://img.shields.io/badge/lang-RU%20%7C%20EN-a371f7?style=flat-square&labelColor=0d1117)](#русская-версия)
-
-[![Buy on Boosty](https://img.shields.io/badge/Buy%20on-Boosty-f15a24?style=for-the-badge)](https://boosty.to/xxxquad)
-[![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xxxquad)
-[![Email](https://img.shields.io/badge/Email-write%20me-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hardcorehudmod@gmail.com)
+[![Buy on Boosty](https://img.shields.io/badge/Buy%20on-Boosty-f15a24?style=for-the-badge&labelColor=7a2c10)](https://boosty.to/xxxquad)
+[![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=for-the-badge&labelColor=11496b&logo=telegram&logoColor=white)](https://t.me/xxxquad)
+[![Email](https://img.shields.io/badge/Email-write%20me-ea4335?style=for-the-badge&labelColor=7a2018&logo=gmail&logoColor=white)](mailto:hardcorehudmod@gmail.com)
 
 **English** &nbsp;·&nbsp; [Русский](#русская-версия)
 
 </div>
-
----
 
 ## Overview
 
@@ -30,8 +26,6 @@ It works in singleplayer, over LAN, and on dedicated servers. It supports Russia
 
 > [!IMPORTANT]
 > **Price: 699 RUB.** Everything is delivered through Boosty DMs, see [Buying](#buying).
-
----
 
 ## What the HUD shows
 
@@ -43,8 +37,6 @@ It works in singleplayer, over LAN, and on dedicated servers. It supports Russia
 | **Stats section** | Selected lines with item icons, one to eight lines per page, and automatic page switching. |
 | **Goals section** | Tracks items and mobs in pieces or stacks and plays a completion animation. |
 | **Layout** | Long names are trimmed neatly so the panel does not jump around. Values are shown in meters or kilometers, hearts, time, and days. |
-
----
 
 ## What you can track
 
@@ -110,8 +102,6 @@ It works in singleplayer, over LAN, and on dedicated servers. It supports Russia
 
 </details>
 
----
-
 ## How stats are counted
 
 > [!NOTE]
@@ -123,8 +113,6 @@ It works in singleplayer, over LAN, and on dedicated servers. It supports Russia
 - Counters are stored per player and survive death
 - Vanilla stats cover the whole world history, while mining counters start when the mod is installed
 
----
-
 ## Goals
 
 - Goals can target a mob kill or a block or item
@@ -132,8 +120,6 @@ It works in singleplayer, over LAN, and on dedicated servers. It supports Russia
 - Progress starts when the goal is created, not at world start
 - When completed, the goal flashes, flies away, and disappears while the rest move up
 - Goals support search, drag-and-drop ordering, separate pages, and display time
-
----
 
 ## Settings
 
@@ -148,8 +134,6 @@ Press <kbd>F6</kbd> to open the menu. There are six tabs:
 - Switch Russian and English on the fly
 - Keep a separate config for every world and server, settings save automatically
 
----
-
 ## Multiplayer
 
 > [!WARNING]
@@ -157,8 +141,6 @@ Press <kbd>F6</kbd> to open the menu. There are six tabs:
 
 - The server calculates stats and the client displays them
 - A server needs a separate key, message me in advance, because server keys are not always possible
-
----
 
 ## What's new in version 3
 
@@ -171,16 +153,12 @@ Press <kbd>F6</kbd> to open the menu. There are six tabs:
 | **5** | Multiplayer, real-time updates, and version checks were added |
 | **6** | A new interface with search, drag-and-drop, and color pickers was added |
 
----
-
 ## Buying
 
 1. Message me in Boosty DMs or use the contacts below
 2. After purchase, I send you the mod
 3. You open the activation window in the game by pressing <kbd>F6</kbd>, copy your HWID, and send it to me
 4. I issue your license key, move it to the mods folder, and after restarting everything works
-
----
 
 ## License and HWID
 
@@ -191,16 +169,12 @@ The key is tied to your PC's HWID. You can copy the HWID in the activation windo
 > [!CAUTION]
 > Without a valid key the HUD does not render, and the server part on a dedicated server will not start.
 
----
-
 ## Languages and versions
 
 > [!TIP]
 > Need a different language or a build for another Minecraft or Fabric version? Message me and I can do it for a small extra fee.
 
 Time and price depend on the version, so ask in advance.
-
----
 
 ## Requirements
 
@@ -216,17 +190,13 @@ Time and price depend on the version, so ask in advance.
 > [!TIP]
 > Other compatible 26.3 Fabric API versions usually work, but ask first.
 
----
-
 ## Contacts
 
-[![Boosty](https://img.shields.io/badge/Buy-Boosty-f15a24?style=flat-square&labelColor=0d1117)](https://boosty.to/xxxquad)
-[![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=flat-square&labelColor=0d1117)](https://t.me/xxxquad)
-[![Email](https://img.shields.io/badge/Email-hardcorehudmod%40gmail.com-ea4335?style=flat-square&labelColor=0d1117)](mailto:hardcorehudmod@gmail.com)
+[![Boosty](https://img.shields.io/badge/Buy-Boosty-f15a24?style=flat-square&labelColor=7a2c10)](https://boosty.to/xxxquad)
+[![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=flat-square&labelColor=11496b)](https://t.me/xxxquad)
+[![Email](https://img.shields.io/badge/Email-hardcorehudmod%40gmail.com-ea4335?style=flat-square&labelColor=7a2018)](mailto:hardcorehudmod@gmail.com)
 
 If you find a bug, have a suggestion, or a question, message me as well.
-
----
 
 <div align="center">
 
@@ -236,8 +206,6 @@ If you find a bug, have a suggestion, or a question, message me as well.
 
 </div>
 
----
-
 ## Обзор
 
 Hardcore HUD - это мод для Fabric, который собирает статистику игрока и показывает её прямо в игре: добычу, убийства, перемещения, урон, достижения и личные цели. Больше не нужно держать цифры в голове или лезть в сторонние таблицы. Всё видно в одной аккуратной панели.
@@ -246,8 +214,6 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 
 > [!IMPORTANT]
 > **Цена: 699 рублей.** Покупка и выдача мода идут через личные сообщения Boosty, см. [Покупка](#покупка).
-
----
 
 ## Что показывает HUD
 
@@ -259,8 +225,6 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 | **Статистика** | Выбранные строки с иконками предметов, от одной до восьми строк на страницу, с автопереключением. |
 | **Цели** | Следят за предметами и мобами в штуках или стаках и показывают анимацию выполнения. |
 | **Вёрстка** | Длинные названия аккуратно обрезаются, панель не разъезжается. Значения показываются в метрах или километрах, сердцах, времени и днях. |
-
----
 
 ## Что можно отслеживать
 
@@ -326,8 +290,6 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 
 </details>
 
----
-
 ## Как считается статистика
 
 > [!NOTE]
@@ -339,8 +301,6 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 - Счётчики сохраняются за игроком и переживают смерть
 - Ванильная статистика знает всю историю мира, а счётчики добычи стартуют с момента установки мода
 
----
-
 ## Цели
 
 - Цель можно поставить на убийство моба или на добычу блока или предмета
@@ -348,8 +308,6 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 - Прогресс считается с момента создания цели, а не с начала мира
 - После выполнения цель мигает, улетает и исчезает, остальные поднимаются
 - Цели поддерживают поиск, перетаскивание для порядка, отдельные страницы и время показа
-
----
 
 ## Настройка
 
@@ -364,8 +322,6 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 - Переключать русский и английский на лету
 - Держать отдельный конфиг для каждого мира и сервера, настройки сохраняются автоматически
 
----
-
 ## Мультиплеер
 
 > [!WARNING]
@@ -373,8 +329,6 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 
 - Сервер считает статистику, клиент показывает
 - Для сервера нужен отдельный ключ, напишите заранее
-
----
 
 ## Что нового в версии 3
 
@@ -387,16 +341,12 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 | **5** | Появились мультиплеер, обновление в реальном времени и проверка версий |
 | **6** | Появился новый интерфейс с поиском, перетаскиванием и цветовыми пикерами |
 
----
-
 ## Покупка
 
 1. Напишите в личные сообщения Boosty или на контакты ниже
 2. После покупки я присылаю вам мод
 3. Вы открываете окно активации в игре на <kbd>F6</kbd>, копируете HWID и присылаете мне
 4. Я выдаю ключ лицензии, его нужно перенести в папку с самим модом (mods). После перезапуска все работает
-
----
 
 ## Лицензия и HWID
 
@@ -407,16 +357,12 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 > [!CAUTION]
 > Без действующего ключа HUD не отображается, а серверная часть на выделенном сервере не запускается.
 
----
-
 ## Языки и версии
 
 > [!TIP]
 > Нужен другой язык или сборка под другую версию Minecraft или Fabric? Напишите, и я сделаю за небольшую доплату.
 
 Сроки и цена зависят от версии, поэтому лучше уточнить заранее.
-
----
 
 ## Требования
 
@@ -432,17 +378,13 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 > [!TIP]
 > Другие совместимые версии Fabric API для 26.3 обычно подходят, но лучше уточнить.
 
----
-
 ## Контакты
 
-[![Boosty](https://img.shields.io/badge/Купить-Boosty-f15a24?style=flat-square&labelColor=0d1117)](https://boosty.to/xxxquad)
-[![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=flat-square&labelColor=0d1117)](https://t.me/xxxquad)
-[![Email](https://img.shields.io/badge/Email-hardcorehudmod%40gmail.com-ea4335?style=flat-square&labelColor=0d1117)](mailto:hardcorehudmod@gmail.com)
+[![Boosty](https://img.shields.io/badge/Купить-Boosty-f15a24?style=flat-square&labelColor=7a2c10)](https://boosty.to/xxxquad)
+[![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=flat-square&labelColor=11496b)](https://t.me/xxxquad)
+[![Email](https://img.shields.io/badge/Email-hardcorehudmod%40gmail.com-ea4335?style=flat-square&labelColor=7a2018)](mailto:hardcorehudmod@gmail.com)
 
 Если нашли баг, есть совет по улучшению или вопрос - пишите.
-
----
 
 <div align="center">
 
