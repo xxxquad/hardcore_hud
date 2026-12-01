@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:1f6feb&height=200&section=header&text=Hardcore%20HUD&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=Stats%2C%20goals%20and%20progress%20inside%20Minecraft&descAlignY=64&descSize=16" alt="Hardcore HUD" />
 
-<!-- ВЕРСИЯ: меняй только здесь, в бейдже ниже (3.4.1) -->
 [![Version](https://img.shields.io/badge/version-3.4.1-8957e5?style=flat-square&labelColor=3d2464)](#whats-new-in-version-3)
 [![Minecraft](https://img.shields.io/badge/Minecraft-26.3-3fb950?style=flat-square&labelColor=1b4a26)](#requirements)
 [![Fabric](https://img.shields.io/badge/Fabric-0.20.1%2B-d2a86b?style=flat-square&labelColor=4d3a1e)](#requirements)
@@ -142,7 +141,7 @@ Press <kbd>F6</kbd> to open the menu. There are six tabs:
 - The server calculates stats and the client displays them
 - A server needs a separate key, message me in advance, because server keys are not always possible
 
-## What's new in version 3
+## What's new in version 3.x
 
 | | Change |
 |:--|:--|
@@ -330,7 +329,7 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 - Сервер считает статистику, клиент показывает
 - Для сервера нужен отдельный ключ, напишите заранее
 
-## Что нового в версии 3
+## Что нового в версии 3.x
 
 | | Изменение |
 |:--|:--|
