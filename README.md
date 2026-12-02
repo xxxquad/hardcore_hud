@@ -2,6 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:1f6feb&height=200&section=header&text=Hardcore%20HUD&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=Stats%2C%20goals%20and%20progress%20inside%20Minecraft&descAlignY=64&descSize=16" alt="Hardcore HUD" />
 
+<!-- ВЕРСИЯ: меняй только здесь, в бейдже ниже (3.4.1) -->
 [![Version](https://img.shields.io/badge/version-3.4.1-8957e5?style=flat-square&labelColor=3d2464)](#whats-new-in-version-3)
 [![Minecraft](https://img.shields.io/badge/Minecraft-26.3-3fb950?style=flat-square&labelColor=1b4a26)](#requirements)
 [![Fabric](https://img.shields.io/badge/Fabric-0.20.1%2B-d2a86b?style=flat-square&labelColor=4d3a1e)](#requirements)
@@ -24,7 +25,7 @@ Hardcore HUD is a Fabric mod that collects player stats and shows them right in 
 It works in singleplayer, over LAN, and on dedicated servers. It supports Russian and English and automatically picks up blocks, items, and mobs from other mods. It fits normal playthroughs, hardcore worlds, and servers.
 
 > [!IMPORTANT]
-> **Price: 699 RUB.** Everything is delivered through Boosty DMs, see [Buying](#buying).
+> **Price: 699 RUB.** Purchase and delivery are handled through Boosty DMs or the contacts below, see [Buying](#buying).
 
 ## What the HUD shows
 
@@ -141,7 +142,10 @@ Press <kbd>F6</kbd> to open the menu. There are six tabs:
 - The server calculates stats and the client displays them
 - A server needs a separate key, message me in advance, because server keys are not always possible
 
-## What's new in version 3.x
+> [!IMPORTANT]
+> The server plugin is still in development.
+
+## What's new in version 3
 
 | | Change |
 |:--|:--|
@@ -183,7 +187,7 @@ Time and price depend on the version, so ask in advance.
 | Fabric Loader | **0.20.1** or newer |
 | Fabric API | **0.166.2+26.3** recommended |
 | Java | **25** or newer |
-| Mod loader | **Fabric only**, not Forge or NeoForge |
+| Mod loader | **Fabric** |
 | Multiplayer | Mod needed on both client and server |
 
 > [!TIP]
@@ -212,7 +216,7 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 Мод работает в одиночной игре, по LAN и на выделенных серверах. Поддерживает русский и английский, автоматически подхватывает блоки, предметы и мобов из других модов. Подойдёт для обычных прохождений, хардкорных миров и серверов.
 
 > [!IMPORTANT]
-> **Цена: 699 рублей.** Покупка и выдача мода идут через личные сообщения Boosty, см. [Покупка](#покупка).
+> **Цена: 699 рублей.** Покупка и выдача мода идут через Boosty или по контактам ниже, см. [Покупка](#покупка).
 
 ## Что показывает HUD
 
@@ -329,7 +333,10 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 - Сервер считает статистику, клиент показывает
 - Для сервера нужен отдельный ключ, напишите заранее
 
-## Что нового в версии 3.x
+> [!IMPORTANT]
+> Серверный плагин ещё в разработке.
+
+## Что нового в версии 3
 
 | | Изменение |
 |:--|:--|
@@ -371,7 +378,7 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 | Fabric Loader | **0.20.1** или новее |
 | Fabric API | рекомендуется **0.166.2+26.3** |
 | Java | **25** или новее |
-| Загрузчик модов | **только Fabric**, не Forge и не NeoForge |
+| Загрузчик модов | **Fabric** |
 | Мультиплеер | мод нужен и на клиенте, и на сервере |
 
 > [!TIP]
@@ -387,7 +394,7 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 
 <div align="center">
 
-**Hardcore HUD** · Fabric mod · Minecraft 26.3
-[License](LICENSE.txt) · Made by [xxxquad](https://github.com/xxxquad)
+**Hardcore HUD** · Fabric mod
+Made by [xxxquad](https://github.com/xxxquad) · [License](LICENSE.txt)
 
 </div>
