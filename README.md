@@ -13,6 +13,7 @@
 [![Buy on Boosty](https://img.shields.io/badge/Buy%20on-Boosty-f15a24?style=for-the-badge&labelColor=7a2c10)](https://boosty.to/xxxquad)
 [![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=for-the-badge&labelColor=11496b&logo=telegram&logoColor=white)](https://t.me/xxxquad)
 [![Email](https://img.shields.io/badge/Email-write%20me-ea4335?style=for-the-badge&labelColor=7a2018&logo=gmail&logoColor=white)](mailto:hardcorehudmod@gmail.com)
+[![Planet Minecraft](https://img.shields.io/badge/Planet%20Minecraft-screenshots-3f9e3f?style=for-the-badge&labelColor=1e4a22)](https://www.planetminecraft.com/mod/hardcore-hud-blazeandcave)
 
 **English** &nbsp;·&nbsp; [Русский](#русская-версия)
 
@@ -23,6 +24,9 @@
 Hardcore HUD is a Fabric mod that collects player stats and shows them right in the game: mining, kills, movement, damage, advancements, and personal goals. No more memorizing numbers or checking external spreadsheets. Everything is in one clean panel.
 
 It works in singleplayer, over LAN, and on dedicated servers. It supports Russian and English and automatically picks up blocks, items, and mobs from other mods. It fits normal playthroughs, hardcore worlds, and servers.
+
+> [!TIP]
+> Screenshots and a visual preview are on [Planet Minecraft](https://www.planetminecraft.com/mod/hardcore-hud-blazeandcave).
 
 > [!IMPORTANT]
 > **Price: 699 RUB.** Purchase and delivery are handled through Boosty DMs or the contacts below, see [Buying](#buying).
@@ -198,6 +202,7 @@ Time and price depend on the version, so ask in advance.
 [![Boosty](https://img.shields.io/badge/Buy-Boosty-f15a24?style=flat-square&labelColor=7a2c10)](https://boosty.to/xxxquad)
 [![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=flat-square&labelColor=11496b)](https://t.me/xxxquad)
 [![Email](https://img.shields.io/badge/Email-hardcorehudmod%40gmail.com-ea4335?style=flat-square&labelColor=7a2018)](mailto:hardcorehudmod@gmail.com)
+[![Planet Minecraft](https://img.shields.io/badge/Planet%20Minecraft-screenshots-3f9e3f?style=flat-square&labelColor=1e4a22)](https://www.planetminecraft.com/mod/hardcore-hud-blazeandcave)
 
 If you find a bug, have a suggestion, or a question, message me as well.
 
@@ -214,6 +219,9 @@ If you find a bug, have a suggestion, or a question, message me as well.
 Hardcore HUD - это мод для Fabric, который собирает статистику игрока и показывает её прямо в игре: добычу, убийства, перемещения, урон, достижения и личные цели. Больше не нужно держать цифры в голове или лезть в сторонние таблицы. Всё видно в одной аккуратной панели.
 
 Мод работает в одиночной игре, по LAN и на выделенных серверах. Поддерживает русский и английский, автоматически подхватывает блоки, предметы и мобов из других модов. Подойдёт для обычных прохождений, хардкорных миров и серверов.
+
+> [!TIP]
+> Скриншоты и визуальное превью есть на [Planet Minecraft](https://www.planetminecraft.com/mod/hardcore-hud-blazeandcave).
 
 > [!IMPORTANT]
 > **Цена: 699 рублей.** Покупка и выдача мода идут через Boosty или по контактам ниже, см. [Покупка](#покупка).
@@ -389,6 +397,7 @@ Hardcore HUD - это мод для Fabric, который собирает ст
 [![Boosty](https://img.shields.io/badge/Купить-Boosty-f15a24?style=flat-square&labelColor=7a2c10)](https://boosty.to/xxxquad)
 [![Telegram](https://img.shields.io/badge/Telegram-%40xxxquad-26a5e4?style=flat-square&labelColor=11496b)](https://t.me/xxxquad)
 [![Email](https://img.shields.io/badge/Email-hardcorehudmod%40gmail.com-ea4335?style=flat-square&labelColor=7a2018)](mailto:hardcorehudmod@gmail.com)
+[![Planet Minecraft](https://img.shields.io/badge/Planet%20Minecraft-screenshots-3f9e3f?style=flat-square&labelColor=1e4a22)](https://www.planetminecraft.com/mod/hardcore-hud-blazeandcave)
 
 Если нашли баг, есть совет по улучшению или вопрос - пишите.
 
